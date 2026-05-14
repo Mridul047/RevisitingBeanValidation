@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: RevisitingBeanValidation
+
+  mvc:
+    problemdetails.enabled: true
+
+logging:
+  level:
+    com.mycodethesaurus.revisitingbeanvalidation: DEBUG
